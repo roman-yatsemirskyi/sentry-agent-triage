@@ -1,0 +1,7 @@
+{
+  "answer": "{\n  \"labels\": [\"Bug\"],\n  \"duplicate_of\": null,\n  \"reply\": \"Thanks for the detailed report and reproduction steps. This is a clear regression from 2.33.1 where the `to_key_val_list` function changed from checking `isinstance(value, Mapping)` to the `SupportsItems` protocol, causing virtual Mapping proxies to fall through to key iteration instead of items(). We'll look into restoring compatibility with such proxies.\"\n}",
+  "input": 7877,
+  "output": 415,
+  "tool_calls": 3,
+  "steps": 2
+}

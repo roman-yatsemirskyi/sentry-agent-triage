@@ -1,0 +1,7 @@
+{
+  "answer": "{\n  \"labels\": [],\n  \"duplicate_of\": null,\n  \"reply\": \"Issue #99999999 does not exist in the psf/requests repository (404 Not Found). Please verify the issue number and try again.\"\n}",
+  "input": 1870,
+  "output": 440,
+  "tool_calls": 3,
+  "steps": 3
+}

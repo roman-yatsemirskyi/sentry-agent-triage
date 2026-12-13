@@ -1,0 +1,7 @@
+{
+  "answer": "{\n  \"labels\": [\"Bug\"],\n  \"duplicate_of\": null,\n  \"reply\": \"Thanks for the detailed report and reproduction. This looks like a regression in 2.34.0 where the `SupportsItems` protocol check in `to_key_val_list` fails for virtual Mapping subclasses, causing keys to be iterated instead of items. We'll investigate restoring the previous behavior.\"\n}",
+  "input": 3199,
+  "output": 475,
+  "tool_calls": 3,
+  "steps": 3
+}

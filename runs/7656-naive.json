@@ -1,0 +1,7 @@
+{
+  "answer": "{\n  \"labels\": [\"Feature Request\"],\n  \"duplicate_of\": null,\n  \"reply\": \"This is a feature request to accept pathlib.Path (or os.PathLike) objects for the `verify` parameter, similar to the related request for `cert` in #5936. The issue also notes that documentation around path parameters is vague about accepted types. We'll consider expanding type support and clarifying docs in a future release.\"\n}",
+  "input": 13380,
+  "output": 729,
+  "tool_calls": 3,
+  "steps": 3
+}

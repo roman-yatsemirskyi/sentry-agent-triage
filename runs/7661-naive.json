@@ -1,0 +1,7 @@
+{
+  "answer": "{\n  \"labels\": [\"Bug\"],\n  \"duplicate_of\": null,\n  \"reply\": \"Thanks for the detailed report with a clear reproduction. This is a genuine bug in `HTTPDigestAuth.handle_401()`: the substring check `\"digest\" in s_auth.lower()` can match non-Digest schemes whose parameter values contain \"digest\", leading to an unhandled `KeyError('realm')`. I've labeled this as a Bug for the maintainers to review.\"\n}",
+  "input": 13200,
+  "output": 525,
+  "tool_calls": 3,
+  "steps": 3
+}

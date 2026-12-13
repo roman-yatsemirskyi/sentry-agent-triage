@@ -1,0 +1,7 @@
+{
+  "answer": "{\n  \"labels\": [\"Bug\"],\n  \"duplicate_of\": null,\n  \"reply\": \"This is a genuine bug in HTTPDigestAuth.handle_401() where checking `\\\"digest\\\" in s_auth.lower()` falsely matches non-Digest schemes whose parameter values contain the substring \\\"digest\\\" (e.g., `Basic realm=\\\"my-digest-service\\\"`). The fix should verify the scheme is actually Digest before parsing challenge fields, and handle missing `realn`/`nonce` gracefully. No duplicate issues found.\"\n}",
+  "input": 3280,
+  "output": 480,
+  "tool_calls": 3,
+  "steps": 3
+}

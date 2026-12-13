@@ -1,0 +1,7 @@
+{
+  "answer": "{\n  \"labels\": [\"Bug\"],\n  \"duplicate_of\": null,\n  \"reply\": \"Thanks for the detailed report. I've labeled this as a Bug. The SIGSEGV under concurrent HTTPS connections with verify=True appears related to the per-connection load_verify_locations() call introduced in 2.32.5, and we'll investigate a fix.\"\n}",
+  "input": 3208,
+  "output": 560,
+  "tool_calls": 3,
+  "steps": 3
+}

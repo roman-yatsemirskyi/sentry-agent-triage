@@ -1,0 +1,7 @@
+{
+  "answer": "{\n  \"labels\": [\"Bug\"],\n  \"duplicate_of\": null,\n  \"reply\": \"Thanks for the detailed report and bisect. This is a real bug tied to the per-connection `ca_certs` assignment restored in 2.32.5 (commit 90fee087), related to #7040 but distinct since it hits the default verify=True path and causes SIGSEGVs under concurrency rather than breaking custom SSL contexts. I'm labeling it as a Bug so it gets triaged for a fix.\"\n}",
+  "input": 14517,
+  "output": 592,
+  "tool_calls": 3,
+  "steps": 3
+}
